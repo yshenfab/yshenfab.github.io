@@ -10,7 +10,7 @@ I am open for collaboration. Please feel free to reach out if you are interested
 
 ## Education
 
-- 2024-present, University of Technology Sydney, Australia
+- 2024-2027, University of Technology Sydney, Australia
 - 2014-2016, University of Notre Dame, United States
 - 2009-2013, Northwestern Polytechnical University, China
 
@@ -20,6 +20,7 @@ AI, Robotics, Multi-Agent Systems, Swarm Intelligence, Reinforcement Learning, E
 
 ## News
 
+- [2026/12] W3C: Learning Who-What-When Coordination for Heuristic Lifelong Multi-Agent Path Finding in Warehouse Automation, Findings of The 26th International Conference on Autonomous Agents and Multiagent Systems (AAMAS 2027)
 - [2026/11] Decentralized Pattern Formation for Swarm Robots with Limited Local Interactions, IEEE Symposium Series on Computational Intelligence (SSCI) 2027
 - [2026/11] VTShift: Compound-Shift-Aware Visuo-Tactile Fusion for Robot Teaching Recognition, IEEE Symposium Series on Computational Intelligence (SSCI) 2027
 - [2026/10] Solving Multi-Robot Task Allocation via Dual-Space Niching Particle Swarm Optimization, Swarm and Evolutionary Computation
