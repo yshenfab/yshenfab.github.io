@@ -11,8 +11,9 @@ I am open for collaboration. Please feel free to reach out if you are interested
 ## Education
 
 - 2024-2027, University of Technology Sydney, Australia
-- 2014-2016, University of Notre Dame, United States
-- 2009-2013, Northwestern Polytechnical University, China
+
+<!-- - 2014-2016, University of Notre Dame, United States -->
+<!-- - 2009-2013, Northwestern Polytechnical University, China -->
 
 ## Research Interests
 
